@@ -3,15 +3,14 @@ using UnityEngine.SceneManagement;
 
 public class GameManagerScript : MonoBehaviour
 {
+    public DecreasingBarScript _decreasingBarScript;
 
-    void Start()
+    void Update()
     {
-        
-    }
-
-    private void Update()
-    {
-        
+        if (_decreasingBarScript.isAlive == false)
+        {
+            OnDeath();
+        }
     }
 
     private void StartNewGame()
@@ -21,6 +20,6 @@ public class GameManagerScript : MonoBehaviour
 
     private void OnDeath()
     {
-        SceneManager.LoadScene("GameOver");
+        SceneManager.LoadScene("GameOver", LoadSceneMode.Single);
     }
 }

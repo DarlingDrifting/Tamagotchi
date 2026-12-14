@@ -3,7 +3,6 @@ using UnityEngine.UI;
 
 public class DecreasingBarScript : MonoBehaviour
 {
-    private float maxBar = 0.95f;
     private float minBar = 0.05f;
 
     public bool isAlive = true;
