@@ -15,10 +15,10 @@ public class DecreasingBarScript : MonoBehaviour
     private void DecreaseBar() // méthode pour diminuer les barres de stats en continu
     {
         statsBar.fillAmount -= decreasingSpeed * Time.fixedDeltaTime;
-
         if (statsBar.fillAmount <= 0)
         {
             SceneManager.LoadScene("GameOver"); // gérer le game over ici me semble plus simple dans mon cas
         }
+
     }
 }

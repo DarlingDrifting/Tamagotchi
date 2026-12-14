@@ -106,12 +106,12 @@ TextureImporter:
       name: amogus_dead_0
       rect:
         serializedVersion: 2
-        x: 138
+        x: 105
         y: 103
-        width: 1954
-        height: 1192
+        width: 1987
+        height: 2373
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -124,33 +124,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: amogus_dead_1
-      rect:
-        serializedVersion: 2
-        x: 330
-        y: 1295
-        width: 1230
-        height: 1178
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aa1d988dadff0d7e0800000000000000
-      internalID: -1742611740391517782
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ce3389258da801f4b85ea7bc190c1462
     internalID: 0
     vertices: []
     indices: 
