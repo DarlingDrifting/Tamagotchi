@@ -266,7 +266,7 @@ GameObject:
   m_Component:
   - component: {fileID: 62132037}
   - component: {fileID: 62132036}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -495,6 +495,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
   decreasingBarScript: {fileID: 399332415}
   fillAmountValue: 0.2
+  _amogusSprite: {fileID: 1347355887743341266, guid: 3a7bd5f7b99933f418bbb811ea4eb981, type: 3}
+  delay: 2
 --- !u!1 &150075321
 GameObject:
   m_ObjectHideFlags: 0
@@ -690,7 +692,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098d865df990f1b489522dd80df76f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DecreasingBarScript
-  isAlive: 1
   decreasingSpeed: 0.05
   statsBar: {fileID: 399332416}
 --- !u!114 &399332416
@@ -886,7 +887,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098d865df990f1b489522dd80df76f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DecreasingBarScript
-  isAlive: 1
   decreasingSpeed: 0.05
   statsBar: {fileID: 460023184}
 --- !u!114 &460023184
@@ -1699,6 +1699,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
   decreasingBarScript: {fileID: 1886143687}
   fillAmountValue: 0.2
+  _amogusSprite: {fileID: 8517416824583178063, guid: 49618e5fca3d0b04caa3cdbcdc8a437f, type: 3}
+  delay: 2
 --- !u!1 &1251168528
 GameObject:
   m_ObjectHideFlags: 0
@@ -1965,6 +1967,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
   decreasingBarScript: {fileID: 460023183}
   fillAmountValue: 0.2
+  _amogusSprite: {fileID: 7184921117442656516, guid: d9d655cb83cc5fe4fbd7bd433ec3c5cd, type: 3}
+  delay: 2
 --- !u!1 &1404573578
 GameObject:
   m_ObjectHideFlags: 0
@@ -2545,7 +2549,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098d865df990f1b489522dd80df76f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DecreasingBarScript
-  isAlive: 1
   decreasingSpeed: 0.05
   statsBar: {fileID: 1886143686}
 --- !u!1 &1921536484
