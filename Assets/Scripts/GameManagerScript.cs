@@ -5,7 +5,7 @@ public class GameManagerScript : MonoBehaviour
 {
     public DecreasingBarScript decreasingBarScript;
 
-    void Update()
+    /*void Update()
     {
         if (decreasingBarScript.isAlive == false)
         {
@@ -13,7 +13,7 @@ public class GameManagerScript : MonoBehaviour
         }
     }
 
-    private void StartNewGame()
+    public void StartNewGame()
     {
         SceneManager.LoadScene("Game");
     }
@@ -21,5 +21,5 @@ public class GameManagerScript : MonoBehaviour
     private void OnDeath()
     {
         SceneManager.LoadScene("GameOver", LoadSceneMode.Single);
-    }
+    }*/
 }

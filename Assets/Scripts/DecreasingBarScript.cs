@@ -1,12 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class DecreasingBarScript : MonoBehaviour
 {
-    private float _minBar = 0.05f;
-
-    public bool isAlive = true;
-
     [SerializeField] private float decreasingSpeed = 0.1f;
 
     public Image statsBar;
@@ -19,9 +16,9 @@ public class DecreasingBarScript : MonoBehaviour
     {
         statsBar.fillAmount -= decreasingSpeed * Time.fixedDeltaTime;
 
-        if (statsBar.fillAmount <= _minBar)
+        if (statsBar.fillAmount <= 0)
         {
-            isAlive = false;
+            SceneManager.LoadScene("GameOver"); // gérer le game over ici me semble plus simple dans mon cas
         }
     }
 }
