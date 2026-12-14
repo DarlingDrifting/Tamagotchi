@@ -3,11 +3,11 @@ using UnityEngine.SceneManagement;
 
 public class GameManagerScript : MonoBehaviour
 {
-    public DecreasingBarScript _decreasingBarScript;
+    public DecreasingBarScript decreasingBarScript;
 
     void Update()
     {
-        if (_decreasingBarScript.isAlive == false)
+        if (decreasingBarScript.isAlive == false)
         {
             OnDeath();
         }

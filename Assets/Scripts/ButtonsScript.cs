@@ -2,15 +2,10 @@ using UnityEngine;
 
 public class ButtonsScript : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public DecreasingBarScript decreasingBarScript;
+    public float fillAmountValue = 0.1f;
+    public void AddFillAmount()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        decreasingBarScript.statsBar.fillAmount += fillAmountValue;
     }
 }

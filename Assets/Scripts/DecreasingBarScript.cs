@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class DecreasingBarScript : MonoBehaviour
 {
-    private float minBar = 0.05f;
+    private float _minBar = 0.05f;
 
     public bool isAlive = true;
 
@@ -19,7 +19,7 @@ public class DecreasingBarScript : MonoBehaviour
     {
         statsBar.fillAmount -= decreasingSpeed * Time.fixedDeltaTime;
 
-        if (statsBar.fillAmount <= minBar)
+        if (statsBar.fillAmount <= _minBar)
         {
             isAlive = false;
         }

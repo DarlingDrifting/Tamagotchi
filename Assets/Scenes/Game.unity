@@ -359,6 +359,7 @@ GameObject:
   - component: {fileID: 76509707}
   - component: {fileID: 76509706}
   - component: {fileID: 76509705}
+  - component: {fileID: 76509708}
   m_Layer: 5
   m_Name: Dance
   m_TagString: Untagged
@@ -429,7 +430,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 76509706}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 76509708}
+        m_TargetAssemblyTypeName: ButtonsScript, Assembly-CSharp
+        m_MethodName: AddFillAmount
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &76509706
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -468,6 +481,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 76509703}
   m_CullTransparentMesh: 1
+--- !u!114 &76509708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 76509703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21eaabfbbc4bcd54094f1a935db775ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
+  decreasingBarScript: {fileID: 399332415}
+  fillAmountValue: 0.2
 --- !u!1 &150075321
 GameObject:
   m_ObjectHideFlags: 0
@@ -1536,6 +1563,7 @@ GameObject:
   - component: {fileID: 1006064374}
   - component: {fileID: 1006064373}
   - component: {fileID: 1006064372}
+  - component: {fileID: 1006064375}
   m_Layer: 5
   m_Name: Feed
   m_TagString: Untagged
@@ -1606,7 +1634,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1006064373}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1006064375}
+        m_TargetAssemblyTypeName: ButtonsScript, Assembly-CSharp
+        m_MethodName: AddFillAmount
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1006064373
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1645,6 +1685,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1006064370}
   m_CullTransparentMesh: 1
+--- !u!114 &1006064375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1006064370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21eaabfbbc4bcd54094f1a935db775ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
+  decreasingBarScript: {fileID: 1886143687}
+  fillAmountValue: 0.2
 --- !u!1 &1251168528
 GameObject:
   m_ObjectHideFlags: 0
@@ -1674,7 +1728,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54f27ae24aa932149bf774948003cc4c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManagerScript
-  _decreasingBarScript: {fileID: 399332415}
+  decreasingBarScript: {fileID: 399332415}
 --- !u!4 &1251168530
 Transform:
   m_ObjectHideFlags: 0
@@ -1775,6 +1829,7 @@ GameObject:
   - component: {fileID: 1389189318}
   - component: {fileID: 1389189317}
   - component: {fileID: 1389189316}
+  - component: {fileID: 1389189319}
   m_Layer: 5
   m_Name: Kiss
   m_TagString: Untagged
@@ -1845,7 +1900,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1389189317}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1389189319}
+        m_TargetAssemblyTypeName: ButtonsScript, Assembly-CSharp
+        m_MethodName: AddFillAmount
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1389189317
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1884,6 +1951,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1389189314}
   m_CullTransparentMesh: 1
+--- !u!114 &1389189319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1389189314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21eaabfbbc4bcd54094f1a935db775ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
+  decreasingBarScript: {fileID: 460023183}
+  fillAmountValue: 0.2
 --- !u!1 &1404573578
 GameObject:
   m_ObjectHideFlags: 0
