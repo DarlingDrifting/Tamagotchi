@@ -2661,10 +2661,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90cefaede17e3354487dbcca6c37a450, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmogusScript
-  hungerStatBar: {fileID: 1886143686}
-  happinessStatBar: {fileID: 399332416}
-  loveStatBar: {fileID: 460023184}
-  totalFillAmount: 1
+  statsBar:
+  - {fileID: 1886143686}
+  - {fileID: 399332416}
+  - {fileID: 460023184}
   fullLifePrefab: {fileID: 8370348750277701243, guid: 7f035abd1b9600941ba10e92b5fb697f, type: 3}
   midLifePrefab: {fileID: 1044958219412257752, guid: 96e93d0f159575b41808461a8a54b134, type: 3}
   deadLifePrefab: {fileID: 5312082173826916936, guid: 67898d0e72257ba4bb8be7d27878a3a6, type: 3}

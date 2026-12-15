@@ -3,15 +3,13 @@ using UnityEngine.UI;
 
 public class AmogusScript : MonoBehaviour
 {
-    public Image hungerStatBar;
-    public Image happinessStatBar;
-    public Image loveStatBar;
 
-    public float totalFillAmount = 1.0f;
+    public Image[] statsBar; // récupérer les 3 images de barres de vie
+
     Vector3 position = Vector3.zero; // position du nouveau game object = 0
     public GameObject fullLifePrefab; // image when >60hp
-    public GameObject midLifePrefab; // image when <60hp & >10hp
-    public GameObject deadLifePrefab; // image when <10hp
+    public GameObject midLifePrefab; // image when <60hp & >20hp
+    public GameObject deadLifePrefab; // image when <20hp
 
     public GameObject currentObject;
 
@@ -25,7 +23,7 @@ public class AmogusScript : MonoBehaviour
 
     private void Update()
     {
-        CalculateTotalFillAmount();
+        CalculateLowestFillAmount();
 
         if (animationIsPlaying == true)
         {
@@ -59,21 +57,23 @@ public class AmogusScript : MonoBehaviour
 
     public void CheckCurrentStatus()
     {
-        if(totalFillAmount > 0.6f && isFullLife == false)
+        float life = CalculateLowestFillAmount();
+
+        if(life > 0.6f && isFullLife == false)
         {
             ChangePlayerPrefab(fullLifePrefab);
             isFullLife = true;
             isMidLife = false;
             isDeadLife = false;
         }
-        else if(totalFillAmount < 0.6f && totalFillAmount > 0.1f && isMidLife == false)
+        else if(life < 0.6f && life > 0.2f && isMidLife == false)
         {
             ChangePlayerPrefab(midLifePrefab);
             isFullLife = false;
             isMidLife = true;
             isDeadLife = false;
         }
-        else if(totalFillAmount < 0.1f && isDeadLife == false)
+        else if(life < 0.2f && isDeadLife == false)
         {
             ChangePlayerPrefab(deadLifePrefab);
             isFullLife = false;
@@ -82,23 +82,33 @@ public class AmogusScript : MonoBehaviour
         }
     }
 
-    private void CalculateTotalFillAmount()
+    private float CalculateLowestFillAmount() // trouver quelle barre à la vie la plus basse pour choisir l'animation
     {
-        totalFillAmount = (hungerStatBar.fillAmount + happinessStatBar.fillAmount + loveStatBar.fillAmount)/3; 
-        // calcul de la moyenne des 3 "vies"
+        float LowestFillAmountValue = 1.0f;
+
+        for (int i = 0; i < statsBar.Length; i++)
+        {
+            if (statsBar[i].fillAmount < LowestFillAmountValue)
+            {
+                LowestFillAmountValue = statsBar[i].fillAmount;
+            }
+        }
+
+        return LowestFillAmountValue;
     }
 
     public void ShowPrefabAfterButton()
     {
-        if (totalFillAmount > 0.6f)
+        float life = CalculateLowestFillAmount();
+        if (life > 0.6f)
         {
             ChangePlayerPrefab(fullLifePrefab);
         }
-        else if (totalFillAmount < 0.6f)
+        else if (life < 0.6f)
         {
             ChangePlayerPrefab(midLifePrefab);
         }
-        else if (totalFillAmount < 0.1f)
+        else if (life < 0.2f)
         {
             ChangePlayerPrefab(deadLifePrefab);
         }
