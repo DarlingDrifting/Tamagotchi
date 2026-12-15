@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 public class DecreasingBarScript : MonoBehaviour
 {
 
-    [SerializeField] private float decreasingSpeed = 0.01f;
+    [SerializeField] private float decreasingSpeed = 0.02f;
 
     public Image statsBar;
     void FixedUpdate()

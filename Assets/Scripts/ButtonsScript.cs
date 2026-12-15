@@ -15,7 +15,7 @@ public class ButtonsScript : MonoBehaviour
     {
         if (amogusScript.animationIsPlaying == false)
         {
-            amogusScript.PlayPrefab(_amogusSprite);
+            amogusScript.PlayPrefab(_amogusSprite); // si aucune "animation" en cours, alors le bouton fonctionne -> instance
             decreasingBarScript.statsBar.fillAmount += fillAmountValue;
         }
     }
