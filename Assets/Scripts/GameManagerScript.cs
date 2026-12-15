@@ -8,5 +8,8 @@ public class GameManagerScript : MonoBehaviour
     {
         SceneManager.LoadScene("Game");
     }
-
+    public static void OnGameQuit()
+    {
+        Application.Quit();
+    }
 }
