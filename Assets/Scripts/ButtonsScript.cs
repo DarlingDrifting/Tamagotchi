@@ -5,6 +5,8 @@ public class ButtonsScript : MonoBehaviour
     public DecreasingBarScript decreasingBarScript;
     public float fillAmountValue = 0.1f;
 
+    public AmogusScript amogusScript;
+
     public GameObject _amogusSprite;
     Vector3 position = Vector3.zero; // position du nouveau game object = 0
     private float _timeCounter = 0.0f;
