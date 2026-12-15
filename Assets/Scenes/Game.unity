@@ -495,9 +495,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
   decreasingBarScript: {fileID: 399332415}
   fillAmountValue: 0.2
-  amogusScript: {fileID: 2106827467}
   _amogusSprite: {fileID: 1347355887743341266, guid: 3a7bd5f7b99933f418bbb811ea4eb981, type: 3}
   delay: 2
+  isLocked: 0
+  amogusScript: {fileID: 2106827467}
 --- !u!1 &150075321
 GameObject:
   m_ObjectHideFlags: 0
@@ -693,7 +694,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098d865df990f1b489522dd80df76f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DecreasingBarScript
-  amogusScript: {fileID: 2106827467}
   decreasingSpeed: 0.05
   statsBar: {fileID: 399332416}
 --- !u!114 &399332416
@@ -889,7 +889,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098d865df990f1b489522dd80df76f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DecreasingBarScript
-  amogusScript: {fileID: 2106827467}
   decreasingSpeed: 0.05
   statsBar: {fileID: 460023184}
 --- !u!114 &460023184
@@ -1702,9 +1701,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
   decreasingBarScript: {fileID: 1886143687}
   fillAmountValue: 0.2
-  amogusScript: {fileID: 2106827467}
   _amogusSprite: {fileID: 8517416824583178063, guid: 49618e5fca3d0b04caa3cdbcdc8a437f, type: 3}
   delay: 2
+  isLocked: 0
+  amogusScript: {fileID: 2106827467}
 --- !u!1 &1251168528
 GameObject:
   m_ObjectHideFlags: 0
@@ -1970,9 +1970,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonsScript
   decreasingBarScript: {fileID: 460023183}
   fillAmountValue: 0.2
-  amogusScript: {fileID: 2106827467}
   _amogusSprite: {fileID: 7184921117442656516, guid: d9d655cb83cc5fe4fbd7bd433ec3c5cd, type: 3}
   delay: 2
+  isLocked: 0
+  amogusScript: {fileID: 2106827467}
 --- !u!1 &1404573578
 GameObject:
   m_ObjectHideFlags: 0
@@ -2553,7 +2554,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 098d865df990f1b489522dd80df76f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DecreasingBarScript
-  amogusScript: {fileID: 2106827467}
   decreasingSpeed: 0.05
   statsBar: {fileID: 1886143686}
 --- !u!1 &1921536484
@@ -2671,6 +2671,7 @@ MonoBehaviour:
   fullLifePrefab: {fileID: 8370348750277701243, guid: 7f035abd1b9600941ba10e92b5fb697f, type: 3}
   midLifePrefab: {fileID: 1044958219412257752, guid: 96e93d0f159575b41808461a8a54b134, type: 3}
   deadLifePrefab: {fileID: 5312082173826916936, guid: 67898d0e72257ba4bb8be7d27878a3a6, type: 3}
+  currentObject: {fileID: 0}
 --- !u!4 &2106827468
 Transform:
   m_ObjectHideFlags: 0

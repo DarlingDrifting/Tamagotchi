@@ -4,9 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class DecreasingBarScript : MonoBehaviour
 {
-    public AmogusScript amogusScript;
 
-    [SerializeField] private float decreasingSpeed = 0.05f;
+    [SerializeField] private float decreasingSpeed = 0.01f;
 
     public Image statsBar;
     void FixedUpdate()
@@ -21,6 +20,5 @@ public class DecreasingBarScript : MonoBehaviour
         {
             SceneManager.LoadScene("GameOver"); // gérer le game over ici me semble plus simple dans mon cas
         }
-        //amogusScript.WhatToInstantiate();
     }
 }
