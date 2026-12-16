@@ -11,13 +11,13 @@ public class AmogusScript : MonoBehaviour
     public GameObject midLifePrefab; // image when <60hp & >20hp
     public GameObject deadLifePrefab; // image when <20hp
 
-    public GameObject currentObject;
+    public GameObject currentObject; // prefab affiché à l'ecran
 
-    public bool isFullLife = false;
+    public bool isFullLife = false; // permet de lancer la méthode CheckCurrentStatus()
     public bool isMidLife = false;
     public bool isDeadLife = false;
 
-    public bool animationIsPlaying = false;
+    public bool animationIsPlaying = false; //savoir si un bouton est appuyé pour bloquer animations des boutons
     public float buttonAnimationDelay = 2.0f;
     private float buttonAnimationTimer = 0.0f;
 
@@ -25,13 +25,13 @@ public class AmogusScript : MonoBehaviour
     {
         CalculateLowestFillAmount();
 
-        if (animationIsPlaying == true)
+        if (animationIsPlaying == true) // true quand on appuie sur un bouton
         {
             buttonAnimationTimer += Time.deltaTime;
-            if (buttonAnimationTimer >= buttonAnimationDelay)
+            if (buttonAnimationTimer >= buttonAnimationDelay) // une fois passé le délais, on peut relancer une animation
             {
                 animationIsPlaying = false;
-                isFullLife = false;
+                isFullLife = false; // afin que current status se relance
                 isMidLife = false;
                 isDeadLife = false;
             }
@@ -42,20 +42,20 @@ public class AmogusScript : MonoBehaviour
         }
     }
 
-    public void PlayPrefab(GameObject prefab)
+    public void PlayPrefab(GameObject prefab) //pour jouer les animations des boutons
     {
         animationIsPlaying = true;
         buttonAnimationTimer = 0.0f;
         ChangePlayerPrefab(prefab);
     }
 
-    public void ChangePlayerPrefab(GameObject newObject)
+    public void ChangePlayerPrefab(GameObject newObject) // pour n'avoir qu'une animation à la fois
     {
         Destroy(currentObject);
         currentObject = Instantiate(newObject, transform.position, Quaternion.identity);
     }
 
-    public void CheckCurrentStatus()
+    public void CheckCurrentStatus() // choisir l'animation selon les pv
     {
         float life = CalculateLowestFillAmount();
 
@@ -97,20 +97,4 @@ public class AmogusScript : MonoBehaviour
         return LowestFillAmountValue;
     }
 
-    public void ShowPrefabAfterButton()
-    {
-        float life = CalculateLowestFillAmount();
-        if (life > 0.6f)
-        {
-            ChangePlayerPrefab(fullLifePrefab);
-        }
-        else if (life < 0.6f)
-        {
-            ChangePlayerPrefab(midLifePrefab);
-        }
-        else if (life < 0.2f)
-        {
-            ChangePlayerPrefab(deadLifePrefab);
-        }
-    }
 }

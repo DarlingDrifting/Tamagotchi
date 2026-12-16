@@ -18,8 +18,7 @@ public class DecreasingBarScript : MonoBehaviour
         statsBar.fillAmount -= decreasingSpeed * Time.fixedDeltaTime;
         if (statsBar.fillAmount <= 0)
         {
-            SceneManager.LoadScene("GameOver", LoadSceneMode.Additive); // gérer le game over ici me semble plus simple dans mon cas
-            statsBar.fillAmount = 1.0f;
+            SceneManager.LoadScene("GameOver", LoadSceneMode.Single); // gérer le game over ici me semble plus simple dans mon cas
         }
     }
 }

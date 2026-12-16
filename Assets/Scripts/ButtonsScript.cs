@@ -5,9 +5,7 @@ public class ButtonsScript : MonoBehaviour
     public DecreasingBarScript decreasingBarScript;
     public float fillAmountValue = 0.1f;
 
-    public GameObject _amogusSprite;
-
-    public bool isLocked = false;
+    public GameObject _amogusSprite; //Prefab à instancier quand on appuie sur un bouton
 
     public AmogusScript amogusScript;
 
